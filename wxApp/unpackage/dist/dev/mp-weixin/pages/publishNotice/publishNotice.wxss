@@ -1,0 +1,50 @@
+
+/* 页面整体 */
+.publish-page.data-v-b0111de0 {
+  padding: 100rpx 40rpx;
+  background-color: #f5f7fa;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* 标题 */
+.publish-title.data-v-b0111de0 {
+  font-size: 44rpx;
+  font-weight: bold;
+  text-align: center;
+  color: #1677ff;
+  margin-bottom: 16rpx;
+}
+.publish-subtitle.data-v-b0111de0 {
+  text-align: center;
+  font-size: 26rpx;
+  color: #999;
+  margin-bottom: 60rpx;
+}
+
+/* 卡片输入框 */
+.input-box.data-v-b0111de0 {
+  background: #ffffff;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  margin-bottom: 24rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.06);
+}
+.input-box input.data-v-b0111de0,
+.input-box textarea.data-v-b0111de0 {
+  font-size: 28rpx;
+  color: #333;
+}
+
+/* 按钮 */
+.publish-btn.data-v-b0111de0 {
+  width: 100%;
+  height: 88rpx;
+  line-height: 88rpx;
+  background-color: #1677ff;
+  color: #fff;
+  font-size: 30rpx;
+  border-radius: 16rpx;
+  margin-top: 40rpx;
+  border: none;
+}

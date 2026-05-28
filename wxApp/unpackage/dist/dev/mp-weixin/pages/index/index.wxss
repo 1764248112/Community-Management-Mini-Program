@@ -1,0 +1,81 @@
+
+/* 页面整体容器 */
+.page-container.data-v-1cf27b2a {
+  padding: 20rpx;
+  background-color: #f5f7fa;
+  min-height: 100vh;
+}
+
+/* 模块标题 */
+.section-title.data-v-1cf27b2a {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20rpx;
+  padding-left: 10rpx;
+  border-left: 6rpx solid #409eff;
+}
+
+/* 通知卡片 */
+.notice-card.data-v-1cf27b2a {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 30rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.08);
+}
+
+/* 通知标题 */
+.notice-title.data-v-1cf27b2a {
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 16rpx;
+}
+
+/* 通知内容 */
+.notice-content.data-v-1cf27b2a {
+  font-size: 26rpx;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 20rpx;
+}
+
+/* 通知时间 */
+.notice-time.data-v-1cf27b2a {
+  font-size: 22rpx;
+  color: #999;
+}
+
+/* 功能卡片 - 可点击 */
+.func-card.data-v-1cf27b2a {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 32rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.2s;
+}
+
+/* 点击按下效果 */
+.func-card.data-v-1cf27b2a:active {
+  transform: scale(0.98);
+  opacity: 0.9;
+  background-color: #fafafa;
+}
+
+/* 功能文字 */
+.func-text.data-v-1cf27b2a {
+  font-size: 28rpx;
+  color: #333;
+  font-weight: 500;
+}
+
+/* 右侧箭头 */
+.func-arrow.data-v-1cf27b2a {
+  font-size: 28rpx;
+  color: #ccc;
+}

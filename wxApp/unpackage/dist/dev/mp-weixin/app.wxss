@@ -1,0 +1,5 @@
+
+page{background:#f5f7fa;padding:0;margin:0;}
+.box{background:#fff;border-radius:10px;margin:10px;padding:15px;}
+.btn-margin{margin:15px 10px;}
+page{--status-bar-height:25px;--top-window-height:0px;--window-top:0px;--window-bottom:0px;--window-left:0px;--window-right:0px;--window-magin:0px}[data-c-h="true"]{display: none !important;}
